@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; script-src 'self' 'wasm-unsafe-eval'">
+<title>나만의 전자도서관</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="전자도서관">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#1b1b1b">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home"></main>
+<div id="layer"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input id="pick" type="file" multiple hidden accept=".epub,.pdf,.txt,.md,application/epub+zip,application/pdf,text/plain">
+<input id="pickzip" type="file" hidden accept=".zip,application/zip">
+<input id="pickimg" type="file" hidden accept="image/*">
+<script src="lib/jszip.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
